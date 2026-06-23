@@ -1,4 +1,7 @@
-﻿# django-hello-world
+﻿# djangofirst-hello-world
+
+> **Originally:** `djangofirst`
+
 
 A professional software project built with **Django**.
 
@@ -13,3 +16,4 @@ Install dependencies and follow framework-specific instructions to run locally.
 
 ## License
 See repository for license details.
+
